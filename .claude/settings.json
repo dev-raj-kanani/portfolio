@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Lenovo/Downloads/**)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\Lenovo\\Downloads"
+    ]
+  }
+}
